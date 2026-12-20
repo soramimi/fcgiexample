@@ -1,6 +1,6 @@
 QMAKE_PROJECT_DEPTH = 0
 
-DESTDIR = $$PWD/../src/
+DESTDIR = $$PWD/../../_bin/
 
 TARGET = mcp-client-example
 TEMPLATE = app
