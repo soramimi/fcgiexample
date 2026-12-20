@@ -1,0 +1,9 @@
+.qtcreator/
+build/
+src/mcp-client-example
+*.exe
+*.ilk
+*.pdb
+release/
+Makefile*
+.qmake.stash
