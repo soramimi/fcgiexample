@@ -234,7 +234,7 @@ int main()
 
 	std::string url = "http://127.0.0.1:9000/mcp";
 	// std::string url = "http://10.168.0.80:5000/mcp";
-	WebContext wc(WebClient::HTTP_1_1);
+	WebContext wc;
 	wc.set_keep_alive_enabled(true);
 	WebClient http(&wc);
 

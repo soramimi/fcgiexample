@@ -4,7 +4,7 @@ DESTDIR = $$PWD/../../_bin/
 
 TARGET = mcp-client-example
 TEMPLATE = app
-CONFIG += console c++17
+CONFIG += console c++20
 CONFIG -= app_bundle
 CONFIG -= qt
 
@@ -32,6 +32,7 @@ win32:LIBS += -llibcrypto -llibssl
 
 
 SOURCES += \
+        ../src/inet/httpstatus.cpp \
         ../src/inet/inetclient.cpp \
         ../src/inet/inetresolver.cpp \
         ../src/inet/webclient.cpp \
@@ -40,6 +41,10 @@ SOURCES += \
 HEADERS += \
 	../src/common/base64.h \
 	../src/common/jstream.h \
+	../src/inet/httpstatus.h \
 	../src/inet/inetclient.h \
 	../src/inet/inetresolver.h \
 	../src/inet/webclient.h
+
+DISTFILES += \
+	../src/inet/httpstatus.txt
